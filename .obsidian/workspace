@@ -1,0 +1,99 @@
+{
+  "main": {
+    "id": "965ffa10c475fb39",
+    "type": "split",
+    "children": [
+      {
+        "id": "9861bc4e725f4ac4",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Folder1/testing_infolder.md",
+            "mode": "preview"
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "567a0586b45346c1",
+    "type": "split",
+    "children": [
+      {
+        "id": "94780e898aef203c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b1ef9c05edfa575",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "6575c95635bf0845",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a9984e4425fbd859",
+    "type": "split",
+    "children": [
+      {
+        "id": "420454244d68a8ec",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "32e5e6c0b4a0e9c9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Folder1/testing_infolder.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "9861bc4e725f4ac4",
+  "lastOpenFiles": [
+    "Folder1/testing_infolder.md",
+    "Testing_topic1.md",
+    "Folder1/Untitled.md",
+    "Untitled.md",
+    "This-might-be-1a-but-what-if-I-change-the-title.md",
+    "A-page-to-test-links.md",
+    "Home.md"
+  ]
+}
