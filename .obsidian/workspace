@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Folder1/testing_infolder.md",
+            "file": "Testing_topic1.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Folder1/testing_infolder.md",
+                "file": "Testing_topic1.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,11 +88,11 @@
   },
   "active": "9861bc4e725f4ac4",
   "lastOpenFiles": [
-    "Folder1/testing_infolder.md",
     "Testing_topic1.md",
+    "Home.md",
+    "Folder1/testing_infolder.md",
     "A-page-to-test-links.md",
     "This-might-be-1a-but-what-if-I-change-the-title.md",
-    "Home.md",
     "Folder1/Untitled.md",
     "Untitled.md"
   ]
