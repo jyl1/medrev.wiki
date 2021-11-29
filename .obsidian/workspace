@@ -9,7 +9,7 @@
         "state": {
           "type": "markdown",
           "state": {
-            "file": "Testing_topic1.md",
+            "file": "_Sidebar.md",
             "mode": "source"
           }
         }
@@ -68,7 +68,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Testing_topic1.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -88,6 +88,7 @@
   },
   "active": "9861bc4e725f4ac4",
   "lastOpenFiles": [
+    "_Sidebar.md",
     "Testing_topic1.md",
     "Home.md",
     "Folder1/testing_infolder.md",

@@ -1,1 +1,1 @@
-Test test test test
+Let's point the sidebar to [[Testing_topic1]]
